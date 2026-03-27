@@ -1,0 +1,74 @@
+[
+  {
+    "origen": "Bonao",
+    "destino": "Santo Domingo",
+    "tipo": "Guagua",
+    "tramos": [
+      { "tiempo_min": 90, "costo": 350 }
+    ]
+  },
+  {
+    "origen": "Bonao",
+    "destino": "Santiago",
+    "tipo": "Guagua",
+    "tramos": [
+      { "tiempo_min": 60, "costo": 150 }
+    ]
+  },
+  {
+    "origen": "Santo Domingo",
+    "destino": "Bonao",
+    "tipo": "Guagua",
+    "tramos": [
+      { "tiempo_min": 95, "costo": 350 }
+    ]
+  },
+  {
+    "origen": "Santo Domingo",
+    "destino": "Santiago",
+    "tipo": "Guagua",
+    "tramos": [
+      { "tiempo_min": 150, "costo": 400 }
+    ]
+  },
+  {
+    "origen": "Santo Domingo",
+    "destino": "La Vega",
+    "tipo": "Concho",
+    "tramos": [
+      { "tiempo_min": 120, "costo": 450 }
+    ]
+  },
+  {
+    "origen": "Santiago",
+    "destino": "Santo Domingo",
+    "tipo": "Concho",
+    "tramos": [
+      { "tiempo_min": 140, "costo": 450 }
+    ]
+  },
+  {
+    "origen": "Santiago",
+    "destino": "La Vega",
+    "tipo": "Guagua",
+    "tramos": [
+      { "tiempo_min": 30, "costo": 100 }
+    ]
+  },
+  {
+    "origen": "La Vega",
+    "destino": "Santiago",
+    "tipo": "Guagua",
+    "tramos": [
+      { "tiempo_min": 35, "costo": 100 }
+    ]
+  },
+  {
+    "origen": "La Vega",
+    "destino": "Bonao",
+    "tipo": "Concho",
+    "tramos": [
+      { "tiempo_min": 45, "costo": 200 }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "nombre": "Lluvia",
+    "tiempo_pct": 20,
+    "costo_extra": 25,
+    "activa": true
+  },
+  {
+    "nombre": "Hora pico",
+    "tiempo_pct": 30,
+    "costo_extra": 0,
+    "activa": false
+  }
+]
